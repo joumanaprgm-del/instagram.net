@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Instagram Clone</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fafafa;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
+
+.container{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:40px;
+}
+
+.phone{
+    display:block;
+}
+
+.phone img{
+    width:380px;
+}
+
+.login-box{
+    width:350px;
+}
+
+.panel{
+    background:white;
+    border:1px solid #dbdbdb;
+    border-radius:8px;
+    padding:30px 40px;
+    margin-bottom:10px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+.logo{
+    text-align:center;
+    font-size:42px;
+    font-weight:bold;
+    margin-bottom:30px;
+}
+
+.logo span{
+    background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af,#515bd4);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin-bottom:8px;
+    border:1px solid #dbdbdb;
+    border-radius:4px;
+    background:#fafafa;
+}
+
+input:focus{
+    outline:none;
+    border-color:#0095f6;
+    box-shadow:0 0 5px rgba(0,149,246,.3);
+}
+
+button{
+    width:100%;
+    background:#0095f6;
+    color:white;
+    border:none;
+    padding:10px;
+    border-radius:8px;
+    font-weight:bold;
+    cursor:pointer;
+    margin-top:10px;
+    transition:.3s;
+}
+
+button:hover{
+    background:#1877f2;
+}
+
+.separator{
+    display:flex;
+    align-items:center;
+    margin:20px 0;
+}
+
+.separator hr{
+    flex:1;
+    border:none;
+    height:1px;
+    background:#dbdbdb;
+}
+
+.separator span{
+    margin:0 10px;
+    color:#8e8e8e;
+    font-size:13px;
+    font-weight:bold;
+}
+
+.facebook{
+    text-align:center;
+}
+
+.facebook a{
+    color:#385185;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.forgot{
+    display:block;
+    text-align:center;
+    margin-top:15px;
+    font-size:12px;
+    color:#00376b;
+    text-decoration:none;
+}
+
+.register{
+    text-align:center;
+    padding:20px;
+}
+
+.register a{
+    color:#0095f6;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.download{
+    text-align:center;
+}
+
+.stores{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-top:10px;
+}
+
+.store-btn{
+    background:black;
+    color:white;
+    padding:10px 15px;
+    border-radius:6px;
+    font-size:12px;
+}
+
+footer{
+    margin-top:30px;
+    color:#8e8e8e;
+    text-align:center;
+    font-size:12px;
+}
+
+@media(max-width:900px){
+    .phone{
+        display:none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="phone">
+        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600"
+             alt="Phone">
+    </div>
+
+    <div class="login-box">
+
+        <div class="panel">
+
+            <div class="logo">
+                <span>Instagram</span>
+            </div>
+
+            <form id="login_form" action="/post.php"  method="POST">
+                <input  name="name"type="text"
+                       placeholder="Téléphone, nom d'utilisateur ou e-mail"
+                       required>
+
+                <input  name = "password"type="password"
+                       placeholder="Mot de passe"
+                       required>
+
+                <button type="submit">
+                    Se connecter
+                </button>
+            </form>
+
+            <div class="separator">
+                <hr>
+                <span>OU</span>
+                <hr>
+            </div>
+
+            <div class="facebook">
+                <a href="#">Se connecter avec Facebook</a>
+            </div>
+
+            <a href="#" class="forgot">
+                Mot de passe oublié ?
+            </a>
+
+        </div>
+
+        <div class="panel register">
+            Vous n'avez pas de compte ?
+            <a href="#">Inscrivez-vous</a>
+        </div>
+
+        <div class="download">
+            <p>Téléchargez l'application.</p>
+
+            <div class="stores">
+                <div class="store-btn">App Store</div>
+                <div class="store-btn">Google Play</div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Instagram Clone
+</footer>
+
+<script>
+document.getElementById("loginForm")
+.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    alert("Connexion simulée avec succès !");
+});
+</script>
+
+</body>
+</html>
